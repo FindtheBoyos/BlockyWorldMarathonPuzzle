@@ -1,0 +1,38 @@
+
+body {
+    background-color: #080808;
+    color: #ffffff;
+    font-family: monospace;
+    text-align: center;
+    padding-top: 150px;
+}
+
+h1 {
+    font-size: 40px;
+    letter-spacing: 8px;
+}
+
+p {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+img {
+    display: block;
+    max-width: 600px;
+    width: 80%;
+    height: auto;
+    margin: 35px auto;
+}
+a {
+    color: cyan;
+    text-decoration: none;
+}
+
+a:visited {
+    color: cyan;
+}
+
+.level-text {
+    color: #0a0a0a;
+}
